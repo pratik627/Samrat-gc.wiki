@@ -1,0 +1,2 @@
+Welcome to the Samrat-gc wiki!
+HELLO MY NAME IS **SAMRAT GC** i am SCIENTIST i am interested in science and technology i had discovered new physics formula namely _D=B*F where D stands for Distance ,B for backward and F for force.I have check the formula the formula work correctly.In science there is a formula to claculate _distance is **D=V/t** i had discover new way for calculating distance of moving object in which velocity and time taken of an object are not included.i have theortical proof of this formula i.e D=B*F_
